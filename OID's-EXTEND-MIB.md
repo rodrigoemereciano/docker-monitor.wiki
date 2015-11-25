@@ -1,5 +1,5 @@
 Para configuração abaixo ser bem sucedida é necessário a instalação dos seguintes pacotes:
-- snmp e snmp-mibs-downloader
+- snmp , snmpd e snmp-mibs-downloader download-mibs
 
 Adicionar em extend em Agente Extend o diretório do script no arquivo /etc/snmp/snmpd.conf
 
