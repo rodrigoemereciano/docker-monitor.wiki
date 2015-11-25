@@ -1,3 +1,8 @@
+Para configuração abaixo ser bem sucedida é necessário a instalação dos seguintes pacotes:
+- snmp e snmp-mibs-downloader
+
+Adicionar em extend em Agente Extend o diretório do script no arquivo /etc/snmp/snmpd.conf
+
 OID's para implementação de itens no zabbix:
 
 Taxa de CPU - Docker: .1.3.6.1.4.1.8072.1.3.2.3.1.1.6.100.111.99.107.101.114
