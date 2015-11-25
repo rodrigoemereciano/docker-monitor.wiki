@@ -1,7 +1,7 @@
 Para configuração abaixo ser bem sucedida é necessário a instalação dos seguintes pacotes:
 - snmp , snmpd e snmp-mibs-downloader download-mibs
 
-Adicionar na tag extend em Agente Extend o diretório do script no arquivo /etc/snmp/snmpd.conf
+Adicionar na tag extend em EXTENDING THE AGENT o diretório do script no arquivo /etc/snmp/snmpd.conf
 
 OID's para implementação de itens no zabbix:
 
