@@ -15,4 +15,4 @@ Após criar itens, você pode criar gráficos com os itens criados, para monitor
 
 Também é necessário criar triggers com condições de alerta, para o valor -10. Com grau de **ATENÇÃO** quando o docker container, não fornecer coleta de dados. 
 ***
- 
+ ![Print Gráficos](https://www.dropbox.com/s/f2uc76w5zgak9ku/Captura%20de%20tela%20de%202015-11-25%2018%3A03%3A57.png?dl=0)
